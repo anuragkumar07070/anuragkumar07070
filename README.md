@@ -2,39 +2,42 @@
 
 <p align="center">
   <b>Cloud &amp; DevOps-focused engineer</b> · AWS Certified Cloud Practitioner · Delhi, India<br/>
-  I build and deploy things on AWS and Docker, and automate them with Terraform.
+  I build applications, deploy them on AWS and Docker, and automate the infrastructure with Terraform.
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/anurag07070"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:anuragkumar07070@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner"/>
+  <a href="https://www.credly.com/badges/c073288e-9fcb-441c-ad6a-49cc1f128862/public_url"><img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner"/></a>
 </p>
 
-<p align="center"><b>🟢 Open to entry-level Cloud, DevOps, Cloud Support and Software Engineer roles</b></p>
+<p align="center"><b>🟢 Open to entry-level Cloud, DevOps, Cloud Support and Software Engineer roles · Available immediately</b></p>
 
 ---
 
-## 🚀 What I'm about
+## 🚀 What I do
 
 - ☁️ Deploy full-stack apps on **AWS** (Lambda, API Gateway, S3, CloudFront, EC2) with infrastructure as code (**Terraform**, **CloudFormation**)
-- 🐳 Containerize and automate deployments with **Docker**, **Nginx** and **Linux**
-- 🔧 Comfortable across the stack: **Node.js, Express, React, MongoDB, MySQL**
-- 📈 Currently learning: **CI/CD with GitHub Actions**, monitoring with CloudWatch, and Kubernetes basics
+- 🐳 Containerize and automate deployments with **Docker**, **Nginx**, **Linux** and **Bash**
+- 🔧 Build across the stack with **Node.js, Express, React, MongoDB and MySQL**
+- 🔁 Learned **GitHub Actions**: CI pipelines, and CD through a self-hosted runner on EC2
+- 📈 Currently learning: monitoring with CloudWatch and Kubernetes basics
 
 ---
 
 ## 🛠️ Featured projects
 
-### [🚢 CloudShip](https://github.com/anuragkumar07070/cloudship): self-hosted deployment platform
-Paste a GitHub URL and get running Docker containers on a live URL, no Dockerfile required. It scans the repo, classifies services, generates Dockerfiles, builds and runs containers on isolated networks behind an Nginx reverse proxy, health-checks them, and cleans up everything on failure. The AWS EC2 host is provisioned with **Terraform**.
+### [🚢 Cloudship](https://github.com/anuragkumar07070/cloudship): container deployment platform
+Turn a GitHub repository URL into running Docker containers. Cloudship scans and classifies the project, generates Dockerfiles when they are missing, then builds and runs each service on its own isolated network behind an Nginx reverse proxy. Health checks capture container logs when something fails, every stage is tracked, and containers, networks, images and proxy routes are cleaned up automatically after a failed deployment. The AWS EC2 host is provisioned with **Terraform**.
 
-`Node.js` `Docker` `Nginx` `Terraform` `AWS EC2` `SQLite` `React`
+`Node.js` `React` `Docker` `Nginx` `Terraform` `AWS EC2` `SQLite` `Linux` `Bash`
 
-### [🍽️ QuickDine](https://d3ej02bp284g7e.cloudfront.net/): QR-based restaurant ordering
-Customers scan a table QR code, order, pay with **Razorpay** and track the order live. Frontend on **S3 + CloudFront**, backend on **Lambda + API Gateway**, all defined in a **CloudFormation** template. JWT auth with role-based access control and real-time updates over Socket.IO.
+> Status: completed and tested locally.
 
-`React` `Node.js` `MongoDB` `Socket.IO` `AWS Lambda` `CloudFormation`
+### [🍽️ QuickDine](https://d3ej02bp284g7e.cloudfront.net/): QR-based restaurant ordering · [Code](https://github.com/anuragkumar07070/QuickDine) · [Live demo](https://d3ej02bp284g7e.cloudfront.net/)
+Customers scan a table QR code, order, pay with **Razorpay** and follow their order live. JWT authentication with role-based access for three roles (Super Admin, Shop Admin, Customer), and a multi-tenant MongoDB schema that keeps each restaurant's data separate. Real-time order updates run over Socket.IO. The frontend is served from **S3 + CloudFront** and the backend runs on **Lambda + API Gateway**, with all infrastructure defined in a **CloudFormation** template.
+
+`React` `Node.js` `Express` `MongoDB` `Socket.IO` `Razorpay` `AWS Lambda` `CloudFormation` `Bash`
 
 ### 🏨 [RoundWorld](https://github.com/anuragkumar07070/RoundWorld): accommodation booking platform
 Full-stack hotel and vacation rental platform.
@@ -52,7 +55,9 @@ Full-stack hotel and vacation rental platform.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Backend &amp; Frontend**
 
@@ -74,7 +79,7 @@ Full-stack hotel and vacation rental platform.
 ## 🎓 Background
 
 - **B.Tech, Computer Science Engineering (Data Science)**, Noida Institute of Engineering and Technology, 2022 to 2026
-- **AWS Certified Cloud Practitioner** (CLF-C02)
+- **AWS Certified Cloud Practitioner** (CLF-C02) · [Verify on Credly](https://www.credly.com/badges/c073288e-9fcb-441c-ad6a-49cc1f128862/public_url)
 - 150+ problems solved on LeetCode (arrays, strings, linked lists, hashing, binary search, recursion)
 
 ---
@@ -90,4 +95,4 @@ Full-stack hotel and vacation rental platform.
 
 ## 📫 Let's connect
 
-I'm happy to chat about cloud, DevOps and deployment automation, or about a role that fits. Email me at **anuragkumar07070@gmail.com** or message me on [LinkedIn](https://linkedin.com/in/anurag07070).
+I'm happy to talk about cloud, DevOps and deployment automation, or about a role that fits. Email me at **anuragkumar07070@gmail.com** or message me on [LinkedIn](https://linkedin.com/in/anurag07070).

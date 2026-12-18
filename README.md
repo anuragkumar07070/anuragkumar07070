@@ -74,7 +74,22 @@
 
 - **B.Tech, Computer Science Engineering (Data Science)**, Noida Institute of Engineering and Technology, 2022 to 2026
 - **AWS Certified Cloud Practitioner** (CLF-C02) · [Verify on Credly](https://www.credly.com/YOUR-CREDLY-BADGE-LINK)
-- 150+ problems solved on LeetCode
+
+## 🏅 Certification
+
+<p align="center">
+  <a href="https://www.credly.com/YOUR-CREDLY-BADGE-LINK">
+    <img src="assets/aws-clf-c02-certificate.png" alt="AWS Certified Cloud Practitioner (CLF-C02) certificate" width="600">
+  </a>
+</p>
+
+## 🧑‍💻 LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/YOUR-LEETCODE-USERNAME/">
+    <img src="https://leetcard.jacoblin.cool/YOUR-LEETCODE-USERNAME?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats">
+  </a>
+</p>
 
 ## 📫 Let's connect
 

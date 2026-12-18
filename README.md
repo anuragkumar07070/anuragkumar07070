@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/anurag07070"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anuragkumar07070@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.credly.com/YOUR-CREDLY-BADGE-LINK"><img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner"></a>
+  <a href="https://www.credly.com/badges/c073288e-9fcb-441c-ad6a-49cc1f128862/public_url"><img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner"></a>
 </p>
 
 <p align="center">
@@ -73,7 +73,7 @@
 
 <p align="center">
   <a href="https://www.credly.com/badges/c073288e-9fcb-441c-ad6a-49cc1f128862/public_url">
-    <img src="https://preview.redd.it/just-passed-the-aws-certified-cloud-practitioner-clf-c02-v0-2x6wdgu9ffbg1.png?width=600&format=png&auto=webp&s=2b820afa31596d9d6c338d6d987b3436fb4d51a4" width="600">
+    <img src="assets/aws-clf-c02-certificate.png" alt="AWS Certified Cloud Practitioner (CLF-C02)" width="300">
   </a>
 </p>
 
@@ -81,7 +81,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/anuragkumar07070/">
-    <img src="https://leetcard.jacoblin.cool/YOUR-LEETCODE-USERNAME?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats">
+    <img src="https://leetcard.jacoblin.cool/anuragkumar07070?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats" width="500">
   </a>
 </p>
 

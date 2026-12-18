@@ -73,7 +73,7 @@
 
 <p align="center">
   <a href="https://www.credly.com/badges/c073288e-9fcb-441c-ad6a-49cc1f128862/public_url">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4J7T2QhIRIbDFEYZotiGqIUcvn0watA8vjnY9B65sBQ&s" width="600">
+    <img src="https://preview.redd.it/just-passed-the-aws-certified-cloud-practitioner-clf-c02-v0-2x6wdgu9ffbg1.png?width=600&format=png&auto=webp&s=2b820afa31596d9d6c338d6d987b3436fb4d51a4" width="600">
   </a>
 </p>
 

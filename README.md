@@ -72,8 +72,8 @@
 ## 🏅 Certification
 
 <p align="center">
-  <a href="https://www.credly.com/YOUR-CREDLY-BADGE-LINK">
-    <img src="https://www.google.com/imgres?q=AWS%20CLF%2002&imgurl=https%3A%2F%2Fpreview.redd.it%2Fjust-passed-the-aws-certified-cloud-practitioner-clf-c02-v0-2x6wdgu9ffbg1.png%3Fwidth%3D600%26format%3Dpng%26auto%3Dwebp%26s%3D2b820afa31596d9d6c338d6d987b3436fb4d51a4&imgrefurl=https%3A%2F%2Fwww.reddit.com%2Fr%2FAWSCertifications%2Fcomments%2F1q46u2w%2Fjust_passed_the_aws_certified_cloud_practitioner%2F&docid=ucJoO294mJ4nHM&tbnid=CapNB3TojLy9-M&vet=12ahUKEwjdt5CKmd2YAxVvcmwGHX_6BOQQnPAOegQILRAA..i&w=600&h=600&hcb=2&ved=2ahUKEwjdt5CKmd2YAxVvcmwGHX_6BOQQnPAOegQILRAA" alt="AWS Certified Cloud Practitioner (CLF-C02) certificate" width="600">
+  <a href="https://www.credly.com/badges/c073288e-9fcb-441c-ad6a-49cc1f128862/public_url">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4J7T2QhIRIbDFEYZotiGqIUcvn0watA8vjnY9B65sBQ&s" width="600">
   </a>
 </p>
 

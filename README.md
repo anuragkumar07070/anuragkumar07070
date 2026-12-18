@@ -34,7 +34,7 @@ Turn a GitHub repository URL into running Docker containers. Cloudship scans and
 
 > Status: completed and tested locally.
 
-### [🍽️ QuickDine](https://d3ej02bp284g7e.cloudfront.net/): QR-based restaurant ordering · [Code](https://github.com/anuragkumar07070/QuickDine) · [Live demo](https://d3ej02bp284g7e.cloudfront.net/)
+### [🍽️ QuickDine](https://github.com/anuragkumar07070/QuickDine): QR-based restaurant ordering · [Code](https://github.com/anuragkumar07070/QuickDine) · [Live demo](https://d3ej02bp284g7e.cloudfront.net/)
 Customers scan a table QR code, order, pay with **Razorpay** and follow their order live. JWT authentication with role-based access for three roles (Super Admin, Shop Admin, Customer), and a multi-tenant MongoDB schema that keeps each restaurant's data separate. Real-time order updates run over Socket.IO. The frontend is served from **S3 + CloudFront** and the backend runs on **Lambda + API Gateway**, with all infrastructure defined in a **CloudFormation** template.
 
 `React` `Node.js` `Express` `MongoDB` `Socket.IO` `Razorpay` `AWS Lambda` `CloudFormation` `Bash`
